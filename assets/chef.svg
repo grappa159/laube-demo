@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="365" viewBox="0 0 520 365" fill="none">
+  <defs>
+    <g id="corner">
+      <path d="M12 104h33V47h70V13M20 95h17V38h70V21M28 85V30h69m-67 38h22V53h32m-31 13v18H35m19-29v13h19"/>
+    </g>
+    <g id="fan">
+      <path d="M260 63C188 80 145 128 145 183c0 55 43 103 115 120-41-34-63-76-63-120s22-86 63-120z" fill="#30251F"/>
+      <path d="M260 63c-59 31-87 73-87 120s28 89 87 120M260 63c-81 19-101 82-101 120s20 101 101 120"/>
+      <path d="M80 183h65m-58-23h62m-54-23h64m-54-23h68m-93 92h69m-57 23h67m-52 23h69"/>
+    </g>
+  </defs>
+  <path fill="#30251F" d="M0 0h520v365H0z"/>
+  <g stroke="#B39A72">
+    <path opacity=".7" d="M12.5 12.5h495v340h-495zM20.5 20.5h479v324h-479z"/>
+    <g opacity=".7">
+      <use href="#corner"/><use href="#corner" transform="translate(520 0) scale(-1 1)"/>
+      <use href="#corner" transform="translate(0 365) scale(1 -1)"/><use href="#corner" transform="translate(520 365) scale(-1)"/>
+      <use href="#fan"/><use href="#fan" transform="translate(520 0) scale(-1 1)"/>
+    </g>
+    <path d="M260 63c-39 40-63 81-63 120s24 80 63 120c39-40 63-81 63-120s-24-80-63-120z" fill="#352820"/>
+    <path d="M260 80c-28 34-48 69-48 103s20 69 48 103c28-34 48-69 48-103s-20-69-48-103z"/>
+    <path d="m260 116 6 55 20 12-20 12-6 55-6-55-20-12 20-12z" fill="#B39A72"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="700" viewBox="0 0 360 700" fill="none">
+  <path fill="#30251F" d="M0 0h252l-35 42h-46l-35 39H95l-32 40v113l117 116L63 466v113l32 40h41l35 39h46l35 42H0z"/>
+  <g stroke="#B39A72" stroke-width="1">
+    <path opacity=".6" d="M0 0h252l-35 42h-46l-35 39H95l-32 40v113l117 116L63 466v113l32 40h41l35 39h46l35 42H0"/>
+    <path opacity=".44" d="M0 36h201l-29 34h-42l-34 40H62l-29 34v91l115 115L33 465v91l29 34h34l34 40h42l29 34H0M0 75h140l-28 33H82l-33 38H24v91l112 113L24 463v91h25l33 38h30l28 33H0"/>
+    <path opacity=".4" d="M0 112h78l-23 27H30L0 170m0 418h78l-23-27H30L0 530m0-262 82 82L0 432M0 288l62 62L0 412m0-103 41 41L0 391m0-62 21 21L0 371"/>
+    <path opacity=".44" d="M0 212v-19h24l39 41m0 232-39 41H0v-19m180-138 16-16 16 16-16 16zm-19 0h-34m85 0h65m16 0h26"/>
+    <path opacity=".48" d="m286 346 4 4-4 4-4-4zM10 19l9-9 9 9-9 9zm0 662 9-9 9 9-9 9z"/>
+    <path opacity=".26" d="M9 0v144m0 407v149M54 0v62m0 576v62m29-700v23m0 654v23"/>
+  </g>
+</svg>

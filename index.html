@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F0E7">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Демонстрационный сайт L’Aube — камерного ресторана Мурада Бердиева с авторскими завтраками и коктейльным баром на Петроградской стороне.">
+  <title>L’Aube — ресторан на Петроградской стороне</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="wordmark" href="#top" aria-label="L’Aube — на главную" lang="fr">L’Aube</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>
+        <span class="sr-only">Навигация</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <div class="nav-left">
+          <a href="#about">О ресторане</a>
+          <a href="#menu">Меню</a>
+        </div>
+        <div class="nav-right">
+          <a href="#contacts">Контакты</a>
+          <a class="button button-outline nav-reserve" href="#booking">Забронировать стол</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero dark" id="top" aria-labelledby="hero-title">
+      <div class="hero-line hero-line-outer" aria-hidden="true"></div>
+      <div class="hero-line hero-line-inner" aria-hidden="true"></div>
+      <img class="hero-wing wing-left" src="./assets/wing.svg" alt="" width="360" height="700">
+      <img class="hero-wing wing-right" src="./assets/wing.svg" alt="" width="360" height="700">
+      <div class="hero-content">
+        <img class="hero-mark" src="./assets/sun.svg" alt="" width="74" height="44">
+        <p class="eyebrow hero-location">Санкт-Петербург</p>
+        <h1 id="hero-title" lang="fr">L’Aube</h1>
+        <p class="hero-description">Камерный ресторан с авторскими завтраками<br class="desktop-break"> и коктейльным баром на Петроградской стороне</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#booking">Забронировать стол</a>
+          <a class="text-link light-link" href="#menu">Посмотреть меню</a>
+        </div>
+      </div>
+      <span class="hero-rule" aria-hidden="true"><span></span></span>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="wrap editorial about-grid reveal">
+        <div class="section-copy">
+          <p class="eyebrow section-label">О ресторане</p>
+          <h2>Камерный ресторан<br class="desktop-break"> на Петроградской</h2>
+          <p>Утром в L’Aube приходят на авторские завтраки, вечером — на ужин и коктейли. Ресторан Мурада Бердиева устроен как лобби-бар небольшого отеля.</p>
+          <p>Интерьер спроектировал Джон Уилан. Арочное зеркало, бархат и латунные детали отсылают к французской классике.</p>
+        </div>
+        <img class="art salon-art" src="./assets/salon.svg" alt="" width="720" height="470" loading="lazy">
+      </div>
+    </section>
+
+    <section id="breakfast" class="section breakfast">
+      <div class="wrap editorial breakfast-grid reveal">
+        <img class="art breakfast-art" src="./assets/breakfast.svg" alt="" width="680" height="460" loading="lazy">
+        <div class="section-copy">
+          <p class="eyebrow section-label">Завтраки</p>
+          <h2>Утро до шести</h2>
+          <p>На завтрак здесь подают испанский омлет с картофелем, шакшуку с брынзой и чесночным хлебом и пшённую кашу с изюмом и фисташковым крамблом.</p>
+          <p class="hours-note">Завтраки ежедневно до 18:00</p>
+          <a class="button button-outline" href="#menu" data-open-category="breakfast">Меню завтраков</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <img src="./assets/sun.svg" width="56" height="33" alt="">
+          <h2>Меню</h2>
+        </div>
+        <div class="menu-sheet reveal">
+          <div class="filters" role="group" aria-label="Категории меню" hidden>
+            <button type="button" data-filter="breakfast" aria-pressed="true" aria-controls="panel-breakfast">Завтраки</button>
+            <button type="button" data-filter="starters" aria-pressed="false" aria-controls="panel-starters">Закуски</button>
+            <button type="button" data-filter="main" aria-pressed="false" aria-controls="panel-main">Основное меню</button>
+            <button type="button" data-filter="desserts" aria-pressed="false" aria-controls="panel-desserts">Десерты</button>
+            <button type="button" data-filter="drinks" aria-pressed="false" aria-controls="panel-drinks">Напитки</button>
+          </div>
+          <p class="sr-only" id="menu-status" role="status"></p>
+          <div id="dish-list">
+            <div class="menu-panel" id="panel-breakfast" data-category="breakfast">
+              <h3 class="panel-title">Завтраки</h3>
+              <ul class="dishes">
+                <li class="dish"><div><h4>Испанский омлет</h4><p>С картофелем</p></div><span class="price">750&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Шакшука</h4><p>С брынзой и чесночным хлебом</p></div><span class="price">950&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Сэндвич с индейкой</h4><p>С трюфельным айоли</p></div><span class="price">1&nbsp;150&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Пшённая каша</h4><p>Изюм, фисташковый крамбл и кешью</p></div><span class="price">590&nbsp;₽</span></li>
+              </ul>
+            </div>
+            <div class="menu-panel" id="panel-starters" data-category="starters">
+              <h3 class="panel-title">Закуски</h3>
+              <ul class="dishes">
+                <li class="dish"><div><h4>Зелёный салат как в Porto19</h4><p>С заправкой на кокосовом молоке</p></div><span class="price">1&nbsp;050&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Брускетта с камчатским крабом</h4><p>С томатной сальсой</p></div><span class="price">1&nbsp;250&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Тунец в хрустящей панировке</h4><p>С соусом тартар</p></div><span class="price">1&nbsp;190&nbsp;₽</span></li>
+              </ul>
+            </div>
+            <div class="menu-panel" id="panel-main" data-category="main">
+              <h3 class="panel-title">Основное меню</h3>
+              <ul class="dishes">
+                <li class="dish"><div><h4>Средиземноморский суп</h4><p>Рыба и морепродукты</p></div><span class="price">1&nbsp;290&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Фитчи-пирог</h4><p>Туркменский пирог с рубленым ягнёнком</p></div><span class="price">1&nbsp;550&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Пирог с палтусом</h4><p>С соусом шампань</p></div><span class="price">1&nbsp;590&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Сибас</h4><p>С соусом бёр-блан</p></div><span class="price">1&nbsp;590&nbsp;₽</span></li>
+              </ul>
+            </div>
+            <div class="menu-panel" id="panel-desserts" data-category="desserts">
+              <h3 class="panel-title">Десерты</h3>
+              <ul class="dishes">
+                <li class="dish"><div><h4>Творожная запеканка</h4><p>Изюм и ванильно-фундучный соус</p></div><span class="price">650&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Чизкейк</h4><p>Баскский чизкейк из меню Porto19</p></div><span class="price">1&nbsp;050&nbsp;₽</span></li>
+              </ul>
+            </div>
+            <div class="menu-panel" id="panel-drinks" data-category="drinks">
+              <h3 class="panel-title">Напитки</h3>
+              <ul class="dishes">
+                <li class="dish"><div><h4>Домашний лимонад</h4><p>Маракуйя и кокос</p></div><span class="price">590&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Домашний морс</h4><p>Из чёрной смородины</p></div><span class="price">450&nbsp;₽</span></li>
+                <li class="dish"><div><h4>Зелёный смузи</h4><p>С авокадо и орехами</p></div><span class="price">550&nbsp;₽</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="menu-source"><a class="text-link" href="https://yandex.com/maps/org/l_aube/176285754385/menu/" target="_blank" rel="noopener">Актуальное меню на Яндекс Картах</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chef" class="section chef dark">
+      <div class="wrap editorial chef-grid reveal">
+        <div class="section-copy">
+          <p class="eyebrow section-label">Шеф-повар</p>
+          <h2>Мурад Бердиев</h2>
+          <p>Создатель Porto19, участник запуска Birch и основатель L’Aube. В его меню соседствуют средиземноморские блюда и туркменский фитчи-пирог с ягнёнком. Из Porto19 он перенёс в L’Aube зелёный салат и баскский чизкейк.</p>
+        </div>
+        <img class="art chef-art" src="./assets/chef.svg" alt="" width="520" height="365" loading="lazy">
+      </div>
+    </section>
+
+    <section id="booking" class="section booking">
+      <div class="wrap reveal">
+        <div class="section-heading">
+          <img src="./assets/sun.svg" width="56" height="33" alt="">
+          <h2>Забронировать стол</h2>
+          <p>Для бронирования <a class="text-link" href="tel:+79119858800">позвоните в ресторан</a>.</p>
+        </div>
+        <form class="booking-form" id="booking-form" aria-describedby="booking-note" hidden>
+          <div class="booking-fields">
+            <div class="booking-field">
+              <label for="booking-date">Дата</label>
+              <input type="date" id="booking-date" required>
+            </div>
+            <div class="booking-field">
+              <label for="booking-time">Время</label>
+              <select id="booking-time" required><option value="">Выберите время</option></select>
+            </div>
+            <div class="booking-field">
+              <label for="booking-guests">Количество гостей</label>
+              <select id="booking-guests" required>
+                <option value="1">1 гость</option><option value="2" selected>2 гостя</option>
+                <option value="3">3 гостя</option><option value="4">4 гостя</option>
+                <option value="5">5 гостей</option><option value="6">6 гостей</option>
+                <option value="7">7 гостей</option><option value="8">8 гостей</option>
+              </select>
+            </div>
+            <button class="button button-dark" type="submit">Забронировать стол</button>
+          </div>
+          <p class="booking-note" id="booking-note">Демонстрационная форма. Подтвердить стол можно по телефону ресторана.</p>
+          <p id="booking-result" class="booking-result" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="site-footer dark">
+    <div class="wrap footer-content">
+      <div class="footer-brand">
+        <p class="eyebrow section-label">Контакты</p>
+        <a class="wordmark" href="#top" lang="fr">L’Aube</a>
+      </div>
+      <div class="footer-address">
+        <h2>Адрес</h2>
+        <address>Санкт-Петербург<br>ул. Малая Зеленина, 4</address>
+        <a class="text-link light-link" href="https://yandex.com/maps/2/saint-petersburg/?mode=routes&amp;rtext=~59.962068,30.282167&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+      </div>
+      <div class="footer-hours">
+        <h2>Часы работы</h2>
+        <dl><div><dt>Пн–Пт</dt><dd>08:00–22:00</dd></div><div><dt>Сб–Вс</dt><dd>09:00–23:00</dd></div></dl>
+      </div>
+      <div class="footer-contact">
+        <h2>Бронирование</h2>
+        <a href="tel:+79119858800">+7 (911) 985-88-00</a>
+        <a class="text-link light-link" href="https://www.instagram.com/laube_rest/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <small>Неофициальный демонстрационный сайт</small>
+      <a class="text-link light-link" href="#top">Наверх</a>
+    </div>
+  </footer>
+</body>
+</html>
